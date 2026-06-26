@@ -1,0 +1,51 @@
+# ============================================
+# BACKEND — Python / Django
+# ============================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# ============================================
+# FRONTEND — Node / React / Vite
+# ============================================
+node_modules/
+dist/
+.cache/
+
+# Vite
+*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# ============================================
+# GENERAL
+# ============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Debug / temp files
+build_errors.txt
+build_errors_2.txt

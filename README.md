@@ -254,7 +254,7 @@ ALLOWED_HOSTS=localhost,127.0.0.1
 ## Course Context
 
 Built for the *Software Engineering* course at  
-**University of Engineering & Technology (UET) Lahore** — Narowal Campus, 2025.
+**University of Engineering & Technology (UET) Lahore**.
 
 ---
 
